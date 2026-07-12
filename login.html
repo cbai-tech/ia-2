@@ -1,0 +1,194 @@
+
+<!--
+    Name: Clive Bailey
+    ID: 1403748
+    Day/Time of class: Wednesday 5-8
+    Module: CIT2011
+    Lab No. IA#2
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+        <!-- Defines the character encoding for the webpage -->
+    <meta charset="UTF-8">
+
+        <!-- Used to make the webpage responsive on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown on the browser tab -->
+    <title>Login | DeskMode JA</title>
+
+    <!--Used to link an external CSS sheet*/-->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+
+       <!-- This header contains the logo, website title, and navigation menu -->
+<header class="site-header">
+
+    <div class="header-container">
+
+        <div class="logo-area">
+
+            <a href="index.html">
+                <img src="Assets/logo.jpg" alt="DeskMode JA logo" class="header-logo"> </a>
+
+                <p>Build a Better Workspace.</p>
+
+            </div>
+
+            <nav class="navbar">
+
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="workspace.html">Workspace Guide</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+                <a href="about.html"class="active">About Us</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+                            <!--Main login page-->
+
+      <main>
+
+
+        <!-- Login form main section -->
+        <section class="form-section">
+
+
+            <div class="form-container">
+
+                <p class="small-heading"> WELCOME BACK </p>
+
+                <h1> Login to DeskMode JA </h1>
+
+                <p>
+                    Enter your account information
+                    to continue. 
+				</p>
+
+
+                <!-- Login form -->
+				
+				<!-- creates a form that sends the entered data to the current page using the POST method -->
+                <form action="#" method="post">
+
+
+                    <!-- email field -->
+                    <div class="form-group">
+
+                        <label for="userid"> Email </label>
+
+                        <input
+                            type="text"
+                            id="userid"
+                            name="userid"
+                            placeholder="Enter email"
+                            required>
+                    </div>
+
+
+                    <!-- Password field -->
+                    <div class="form-group">
+
+                        <label for="password"> Password </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter password"
+                            minlength="6"
+                            required>
+
+                    </div>
+
+                    <!-- Remember me checkbox -->
+                    <div class="checkbox-group">
+
+                        <input
+                            type="checkbox"
+                            id="remember"
+                            name="remember">
+
+                        <label for="remember"> Remember Me </label>
+
+                    </div>
+
+
+                    <!-- Login button -->
+                    <button
+                        type="submit"
+                        class="button full-button"> Login </button>
+
+                </form>
+
+
+                <p class="form-link">
+                    Don't have an account?
+                    <a href="register.html"> Register Here </a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    			<!-- The footer section for the website -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div>
+                <h2>DeskMode JA</h2>
+				
+                <p>Build a Better Workspace.</p>
+
+            </div>
+
+					<!--some frequent links under "quick links" heading-->
+            <div>
+                <h3> Quick Links</h3>
+
+                <a href="products.html">Products</a>
+
+                <a href="workspace.html">Workspace Guide</a>
+
+                <a href="about.html">About Us</a>
+            </div>
+
+
+				<!--Contact info section-->
+            <div>					
+					
+                <h3>Contact</h3>
+
+                <a href="mailto:1403748@utech.edu.jm">1403748@utech.edu.jm</a>
+
+                <p>Kingston, Jamaica </p>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">&copy; 2026 DeskMode JA. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
